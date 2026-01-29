@@ -1,2 +1,2 @@
 touch password.txt;
-echo "****" > password.txt;
+echo "####" > password.txt;
